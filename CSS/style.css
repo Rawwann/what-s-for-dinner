@@ -1,0 +1,281 @@
+/* === Global Styles === */
+:root {
+    --primary-orange: #ea580c;
+    --light-orange: #fff7ed;
+    --dark-orange: #c2410c;
+}
+
+body {
+    background: #FEFBE9;
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+/* === Navbar === */
+.logo-box {
+    width: 40px;
+    height: 40px;
+    background: linear-gradient(45deg, #f97316, #ea580c);
+}
+
+.navbar-avatar {
+    width: 40px;
+    height: 40px;
+    border: 2px solid #FFB86A;
+}
+
+
+.nav-icon-btn {
+    width: 20px;
+    height: 20px;
+    color: #4F5968;
+    transition: all 0.3s ease;
+}
+
+.nav-icon-btn:hover {
+    color: var(--primary-orange);
+}
+
+/* === Main Card Layout === */
+.main-card {
+    height: 400px;
+    border-radius: 24px;
+    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.08);
+    min-height: 600px;
+}
+
+
+/* === Left Column (Image) === */
+.recipe-img-col {
+    height: 100%;
+}
+
+
+/* Rating Capsule */
+.rating-capsule {
+    background: rgba(255, 255, 255, 0.95);
+    backdrop-filter: blur(5px);
+    padding: 8px 16px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+}
+
+/* Info Overlay (Prep, Cook, Serves) */
+.info-overlay {
+    background: rgba(255, 255, 255, 0.95);
+    backdrop-filter: blur(5px);
+    border-radius: 16px;
+    padding: 15px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.15);
+    width: 90%;
+}
+
+/* Warning */
+#time-warning {
+    background-color: #FEF2F2;
+    border-left: 4px solid #FB2C36;
+}
+
+#time-warning i,
+p {
+    color: #FB2C36;
+}
+
+/* === Right Column (Content) === */
+.content-col {
+    max-height: 100vh;
+    overflow-y: auto;
+    overflow-x: hidden;
+}
+
+.content-col::-webkit-scrollbar {
+    width: 8px;
+}
+
+.content-col::-webkit-scrollbar-track {
+    background: #f1f1f1;
+    border-radius: 10px;
+}
+
+.content-col::-webkit-scrollbar-thumb {
+    background: var(--light-orange);
+    border-radius: 10px;
+}
+
+.content-col::-webkit-scrollbar-thumb:hover {
+    background: var(--primary-orange);
+}
+
+/* Share & Save Buttons */
+.icon-btn {
+    width: 40px;
+    height: 40px;
+    color: var(--primary-orange);
+    transition: all 0.3s ease;
+    background-color: var(--light-orange);
+}
+
+.icon-btn:hover {
+    background-color: #faebd6;
+}
+
+/* === Tabs Customization === */
+.custom-tabs {
+    border-bottom: 2px solid #e2e8f0;
+    margin-bottom: 25px;
+}
+
+.custom-tabs .nav-link {
+    border: none;
+    background: none;
+    color: #64748b;
+    padding-bottom: 12px;
+    position: relative;
+}
+
+.custom-tabs .nav-link.active {
+    color: var(--primary-orange);
+}
+
+.custom-tabs .nav-link.active::after {
+    content: '';
+    position: absolute;
+    bottom: -2px;
+    left: 0;
+    width: 100%;
+    height: 2px;
+    background-color: var(--primary-orange);
+}
+
+/* === Tab Contents Styling === */
+
+/* Ingredients */
+#ingredients-list {
+    background-color: var(--light-orange);
+}
+
+.ing-num {
+    width: 28px;
+    height: 28px;
+    background-color: var(--primary-orange);
+    color: white;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-right: 15px;
+}
+
+/* Instructions */
+
+#instructions-list {
+    max-height: 450px;
+    overflow-y: scroll;
+    overflow-x: hidden;
+    padding-right: 10px;
+}
+
+#instructions-list::-webkit-scrollbar {
+    width: 8px;
+}
+
+#instructions-list::-webkit-scrollbar-track {
+    background: var(--light-orange);
+    border-radius: 10px;
+}
+
+#instructions-list::-webkit-scrollbar-thumb {
+    background: #f1f1f1;
+    border-radius: 10px;
+}
+
+#instructions-list::-webkit-scrollbar-thumb:hover {
+    background: var(--primary-orange);
+}
+
+.inst-num {
+    width: 40px;
+    height: 40px;
+    background-color: var(--primary-orange);
+    color: white;
+}
+
+/* Nutrition */
+.nutrition-card {
+    background-color: #F9FAFB;
+    border-radius: 16px;
+    padding: 15px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    transition: transform 0.2s;
+}
+
+.nutri-icon-box {
+    width: 45px;
+    height: 45px;
+    border-radius: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.2rem;
+    margin-right: 12px;
+}
+
+.box-cal {
+    background-color: #fff7ed;
+    color: #ea580c;
+}
+
+.box-prot {
+    background-color: #eff6ff;
+    color: #3b82f6;
+}
+
+.box-carb {
+    background-color: #fefce8;
+    color: #eab308;
+}
+
+.box-fat {
+    background-color: #fef2f2;
+    color: #ef4444;
+}
+
+.box-fiber {
+    background-color: #f0fdf4;
+    color: #22c55e;
+}
+
+.box-sodium {
+    background-color: #fdf4ff;
+    color: #d946ef;
+}
+
+/* Tips Card */
+.tip-card {
+    background-color: #fffbf0;
+    border-left: 4px solid var(--primary-orange);
+}
+
+.check-color {
+    color: var(--primary-orange);
+}
+
+/* Button Gradient */
+.btn-gradient {
+    background: linear-gradient(to right, #ea580c, #c2410c);
+    color: white;
+    border: none;
+    padding: 12px 25px;
+    border-radius: 12px;
+    font-weight: 600;
+    transition: transform 0.2s;
+}
+
+.btn-gradient:hover {
+    background: #c2410c;
+    color: white;
+    transform: scale(1.05);
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.2);
+}
