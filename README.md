@@ -2,7 +2,7 @@
 
 **"What's For Dinner"** is an interactive, responsive web application designed to solve the daily dilemma of meal planning. With a single click, users can generate a random gourmet recipe complete with ingredients, cooking instructions, nutritional breakdown, and professional chef's tips.
 
-## 🔗 [Click Here to View Live Demo]()
+> 🔗 **[Click Here to View Live Demo](https://rawwann.github.io/what-s-for-dinner/)**
 
 ## ✨Features
 
